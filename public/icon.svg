@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="0" fill="#1f1f1f"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#b08a3e" stroke-width="10"/>
+  <g fill="none" stroke="#fafaf7" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 抽象化したタイ文字の子音の形 -->
+    <path d="M196 330V226a60 60 0 0 1 120 0v104"/>
+    <path d="M196 226c0-20 14-30 30-30"/>
+  </g>
+</svg>
